@@ -36082,6 +36082,48 @@
     }
    ],
    "station": "Inginimitiya Spill"
+  },
+  "IG3_river_level:27f5ci9leahw": {
+   "unit": "IG3_river_level",
+   "device_key": "27f5ci9leahw",
+   "done": [],
+   "station": "Vakaneri Tank"
+  },
+  "IG4_river_level:lq62eu35ups": {
+   "unit": "IG4_river_level",
+   "device_key": "lq62eu35ups",
+   "done": [],
+   "station": "Kithul Tank"
+  },
+  "IG5_river_level:235aqwcyxwpw": {
+   "unit": "IG5_river_level",
+   "device_key": "235aqwcyxwpw",
+   "done": [],
+   "station": "Wadamunai Tank"
+  },
+  "IG6_river_level:5trkh6pj6r4s": {
+   "unit": "IG6_river_level",
+   "device_key": "5trkh6pj6r4s",
+   "done": [],
+   "station": "Weligahakandiya Tank"
+  },
+  "IG7_river_level:58ebh56ewu0w": {
+   "unit": "IG7_river_level",
+   "device_key": "58ebh56ewu0w",
+   "done": [],
+   "station": "Thumpankerny Tank"
+  },
+  "IG9_rain:37qv9srt6aww": {
+   "unit": "IG9_rain",
+   "device_key": "37qv9srt6aww",
+   "done": [],
+   "station": "Weligahakandiya"
+  },
+  "IGA_rain:6u3ar8lx59wc": {
+   "unit": "IGA_rain",
+   "device_key": "6u3ar8lx59wc",
+   "done": [],
+   "station": "Thumpankerny"
   }
  }
 }
