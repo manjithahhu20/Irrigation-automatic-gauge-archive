@@ -36612,6 +36612,12 @@
    "device_key": "6u3ar8lx59wc",
    "done": [],
    "station": "Thumpankerny"
+  },
+  "IGC_river_level:2hkje1irhyg4": {
+   "unit": "IGC_river_level",
+   "device_key": "2hkje1irhyg4",
+   "done": [],
+   "station": "Kalmari Anicut"
   }
  }
 }
